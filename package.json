@@ -41,6 +41,6 @@
     "jest-environment-jsdom": "30.5.1",
     "serve": "14.2.8",
     "webpack": "5.114.4",
-    "webpack-cli": "7.3.4"
+    "webpack-cli": "8.0.0"
   }
 }
